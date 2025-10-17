@@ -1,0 +1,16 @@
+{
+  "name": "graphql-sample",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GraphQL API with organized folder structure",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^16.8.1"
+  }
+}
